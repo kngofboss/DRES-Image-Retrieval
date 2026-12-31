@@ -31,16 +31,18 @@ DRES/
 
 ## 3. Chuẩn bị dữ liệu
 
-Trước khi chạy hệ thống, cần chuẩn bị:
+Database đã được trích xuất từ dữ liệu hình ảnh và xây dựng chỉ mục FAISS được cung cấp tại Google Drive:
 
-- Dữ liệu hình ảnh.
-- Cơ sở dữ liệu metadata.
-- Các chỉ mục FAISS.
+**Database và FAISS Index:** [Google Drive - CASTLE5000 Database](https://drive.google.com/drive/folders/1UIQ5e3a1uu2OLBWhM36IcJk3ahv2CTDA)
+
+Người dùng tải dữ liệu từ liên kết trên và đặt các file vào đúng thư mục được cấu hình trong project.
+
+Các thành phần dữ liệu bao gồm:
+- Database metadata.
+- Các chỉ mục FAISS đã được xây dựng.
 - Các file ánh xạ giữa vector và frame ID.
-- Các mô hình embedding và re-ranking.
 
-Đảm bảo các đường dẫn dữ liệu và mô hình được cấu hình chính xác trong project.
-
+Lưu ý: Không cần thực hiện lại quá trình trích xuất đặc trưng và xây dựng chỉ mục FAISS nếu sử dụng database đã được cung cấp.
 ## 4. Khởi chạy hệ thống
 
 Mở terminal tại thư mục dự án, kích hoạt môi trường ảo:
