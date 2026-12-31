@@ -106,9 +106,7 @@ Các độ đo được sử dụng bao gồm:
 - Precision@10 (P@10)
 - Recall@10 (R@10)
 - Average Precision (AP)
-- Mean Average Precision (MAP)
 - Reciprocal Rank (RR)
-- Mean Reciprocal Rank (MRR)
 - Normalized Discounted Cumulative Gain (nDCG@10)
 
 Kết quả đánh giá được sử dụng để phân tích hiệu quả của hệ thống truy xuất hình ảnh.
