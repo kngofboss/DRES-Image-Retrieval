@@ -85,12 +85,6 @@ http://127.0.0.1:8000
 
 ### 5.2. Chạy file đánh giá
 
-Mở terminal tại thư mục dự án, kích hoạt môi trường ảo:
-
-```powershell
-.\.venv\Scripts\activate
-```
-
 Thực hiện chạy file đánh giá:
 
 ```bash
@@ -135,10 +129,4 @@ Kết quả đánh giá được sử dụng để phân tích hiệu quả củ
 | `evaluate_dres.py` | Script đánh giá hệ thống |
 | `test.py` | Script kiểm thử |
 
-## 7. Lưu ý
 
-- Cần chuẩn bị dữ liệu và chỉ mục trước khi thực hiện truy xuất.
-- Các mô hình có thể yêu cầu dung lượng bộ nhớ GPU lớn.
-- Đảm bảo phiên bản PyTorch tương thích với CUDA.
-- Cấu hình các đường dẫn dữ liệu và mô hình phù hợp với môi trường chạy.
-- Không cần xây dựng lại chỉ mục nếu các file index đã được chuẩn bị sẵn và tương thích với cấu hình hiện tại.
