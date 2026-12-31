@@ -71,21 +71,53 @@ Frontend:
 http://127.0.0.1:8000/test
 ```
 
-## 5. Đánh giá hệ thống
+## 5. Hướng dẫn chạy file đánh giá
 
-File `evaluate_dres.py` được sử dụng để thực hiện đánh giá hệ thống truy xuất hình ảnh trên các truy vấn thuộc bộ dữ liệu cuộc thi.
+File `evaluate_dres.py` được sử dụng để đánh giá hiệu quả truy xuất hình ảnh trên các truy vấn thuộc bộ dữ liệu cuộc thi DRES.
 
-File Excel chứa thông tin truy vấn và ground truth được sử dụng trong quá trình đánh giá.
+### 5.1. Khởi chạy Backend
 
-Các độ đo đánh giá bao gồm:
+Trước khi thực hiện đánh giá, cần đảm bảo Backend đang hoạt động tại:
 
-- Precision@K
-- Recall@K
+```text
+http://127.0.0.1:8000
+```
+
+### 5.2. Chạy file đánh giá
+
+Mở terminal tại thư mục dự án, kích hoạt môi trường ảo:
+
+```powershell
+.\.venv\Scripts\activate
+```
+
+Thực hiện chạy file đánh giá:
+
+```bash
+python evaluate_dres.py
+```
+
+### 5.3. Quá trình đánh giá
+
+Chương trình thực hiện các bước:
+
+1. Đọc danh sách truy vấn và Ground Truth từ file Excel.
+2. Gửi truy vấn đến API tìm kiếm của hệ thống.
+3. Thu thập danh sách hình ảnh được truy xuất.
+4. Đối chiếu kết quả truy xuất với Ground Truth.
+5. Tính toán các độ đo đánh giá.
+
+Các độ đo được sử dụng bao gồm:
+
+- Precision@10 (P@10)
+- Recall@10 (R@10)
 - Average Precision (AP)
 - Mean Average Precision (MAP)
 - Reciprocal Rank (RR)
 - Mean Reciprocal Rank (MRR)
-- nDCG@K
+- Normalized Discounted Cumulative Gain (nDCG@10)
+
+Kết quả đánh giá được sử dụng để phân tích hiệu quả của hệ thống truy xuất hình ảnh.
 
 ## 6. Các file chính
 
