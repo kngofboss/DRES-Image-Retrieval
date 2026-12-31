@@ -4,7 +4,7 @@ Hệ thống truy xuất hình ảnh sử dụng mô hình Qwen3-VL-Embedding, F
 
 ## 1. Giới thiệu
 
-DRES là hệ thống tìm kiếm hình ảnh bằng ngôn ngữ tự nhiên. Hệ thống hỗ trợ hai phương pháp:
+Đây là hệ thống tìm kiếm hình ảnh bằng ngôn ngữ tự nhiên. Hệ thống hỗ trợ hai phương pháp:
 
 - **Image-only Retrieval:** Truy xuất dựa trên đặc trưng hình ảnh.
 - **Hybrid Retrieval:** Kết hợp các nguồn đặc trưng hình ảnh và thông tin ngữ nghĩa.
