@@ -45,10 +45,6 @@ Trước khi chạy hệ thống, cần chuẩn bị:
 
 Mở terminal tại thư mục dự án, kích hoạt môi trường ảo:
 
-```powershell
-.\.venv\Scripts\activate
-```
-
 Khởi chạy Backend bằng FastAPI:
 
 ```bash
@@ -65,6 +61,12 @@ API documentation:
 
 ```text
 http://127.0.0.1:8000/docs
+```
+
+Frontend:
+
+```text
+http://127.0.0.1:8000/test
 ```
 
 ## 5. Đánh giá hệ thống
